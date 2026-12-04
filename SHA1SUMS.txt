@@ -1,0 +1,12 @@
+Sentimental Journey (PlayStation) - English translation v1.0 - SHA-1 checksums
+
+The release download
+a19cac1fc509d4c6f2ea5a3fc781edee722554a1  SentimentalJourney-EN-v1.0.zip
+
+Files inside the zip
+fbc81f4967a441d2469934b42f8059fe2b28f0a4  SentimentalJourney-EN-v1.0.xdelta
+92851441e3d56d2afb3955d8cd4feb9fab840288  Sentimental Journey (English).cue
+
+Your disc image (one data track), 338,551,584 bytes
+68a61168a0b9b2b0ed60629cf9014f27c01db0f5  before patching: Sentimental Journey (Japan).bin
+d5ae62e70e8222c594db46e847ef3cb7e7c48b9b  after patching with SentimentalJourney-EN-v1.0.xdelta
